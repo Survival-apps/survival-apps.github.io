@@ -44,7 +44,15 @@ Home supplies room by room: a house map, nearly 600 items, needs by people and d
 
 €7.99 (about $9) · Android
 
- ](https://survival-apps.github.io/item90/)
+ ](https://survival-apps.github.io/item90/) [
+
+MeteoCloth
+
+Turns the forecast into a concrete outfit, with your own clothes too.
+
+€4.99 (about $6) · Android
+
+](https://survival-apps.github.io/meteocloth/)
 
 
 
