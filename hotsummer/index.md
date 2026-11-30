@@ -1,6 +1,6 @@
 ---
 title: "HotSummer — turn heat into action"
-description: "HotSummer turns temperature, humidity, UV and air quality into a concrete next-hour action."
+description: "HotSummer turns temperature, humidity and UV into a concrete next-hour action."
 url: https://survival-apps.github.io/hotsummer/
 ---
 
@@ -22,9 +22,9 @@ Personal risk index
 
 Not just air temperature — perceived temperature in 4 levels. An optional profile (age, weight/height, outdoor activity, health conditions) lowers the alert thresholds if you're more vulnerable to heat.
 
-UV index & air quality
+UV index
 
-Alongside temperature and humidity: UV index (WHO scale) for sun protection, and air quality (European AQI) to know if today is fine for your lungs too, not just the heat.
+Alongside temperature and humidity: the clear-sky UV index (WHO scale) for sun protection.
 
 Safe-window estimate
 
@@ -52,7 +52,7 @@ One tap away: warning signs, what to do immediately, cooling measures, when to c
 
 No account
 
-No ads, no data leaving the phone beyond the weather/map requests needed to work (Open-Meteo and OpenStreetMap — both keyless, no tracking).
+No ads, no data leaving the phone beyond the weather/map requests needed to work (MET Norway through a Survival-apps relay, and OpenStreetMap — no tracking).
 
 ## Screenshots
 
@@ -74,8 +74,8 @@ Not a substitute for medical advice or official heat bulletins — it complement
 
 Sold on the official Survival-apps storefront: [payhip.com/Survivalapps](https://payhip.com/Survivalapps) — one-time payment, no subscription, EU 14-day withdrawal right.
 
-Release APK verified clean on VirusTotal (checked 2026-10-28) — [see the report](https://www.virustotal.com/gui/file/af51c5e76c7ff20c1e73c21cc310eb4ff5cdfd39a82cd1374be4002b38137d5e/detection).
+Release APK verified clean on VirusTotal (checked 2026-11-30) — [see the report](https://www.virustotal.com/gui/file/bba4bce1f6e37dacb3095b436ca46de72bcf90e643e2d04720c1637794123209/detection).
 
-SHA-256 of the sold release (v1.2.1): `af51c5e76c7ff20c1e73c21cc310eb4ff5cdfd39a82cd1374be4002b38137d5e`
+SHA-256 of the sold release (v1.3.0): `bba4bce1f6e37dacb3095b436ca46de72bcf90e643e2d04720c1637794123209`
 
 Made by **Survival-apps** · [Buy on Payhip](https://payhip.com/b/2vjyd) · [More apps](https://survival-apps.github.io/)

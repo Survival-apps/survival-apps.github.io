@@ -16,7 +16,7 @@ Full storefront: [payhip.com/Survivalapps](https://payhip.com/Survivalapps) · B
 
 HotSummer
 
-Turns temperature, humidity, UV and air quality into a concrete next-hour action against extreme heat.
+Turns temperature, humidity and UV into a concrete next-hour action against extreme heat.
 
 €7.99 (about $9) · Android
 
