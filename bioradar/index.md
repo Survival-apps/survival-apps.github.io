@@ -26,6 +26,10 @@ Live data from the iNaturalist community, not a static catalog.
 
 A curated, bilingual (Italian/English) archive always available without a connection.
 
+Potentially dangerous species
+
+A Hazards tab lists, among the sightings near you, the ones from a curated list (snakes, ticks, stinging insects, toxic plants and mushrooms…) with general guidance. An indicative list, not an alert service.
+
 Full species cards
 
 Photo, scientific name, conservation status, Wikipedia summary.
@@ -60,7 +64,7 @@ The radar is the interface — every scan queries real observation data
 
 Explore — 8 offline biomes, each with its typical flora and fauna
 
- Read before using BioRadar is an educational and exploratory tool: information comes from the iNaturalist community and may contain inaccuracies. Do not use it for decisions about edibility, foraging or medicinal use of plants, fungi or animals — always consult a qualified expert for that.
+ Read before using BioRadar is an educational and exploratory tool: information comes from the iNaturalist community and may contain inaccuracies. Do not use it for decisions about edibility, foraging or medicinal use of plants, fungi or animals — always consult a qualified expert for that. The Hazards tab shows an indicative, incomplete list: if a species does not appear, it does not mean the area is safe. Its guidance is general, has not been reviewed by a doctor and, for some groups, has not been checked against official health sources: verify it with a doctor, a pharmacist or a poison center. In an emergency, call your local emergency number.
 
 ## Privacy & verification
 
