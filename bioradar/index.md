@@ -66,8 +66,8 @@ Explore — 8 offline biomes, each with its typical flora and fauna
 
 Sold on the official Survival-apps storefront: [payhip.com/Survivalapps](https://payhip.com/Survivalapps) — one-time payment, no subscription, EU 14-day withdrawal right.
 
-Release APK verified clean on VirusTotal (checked 2026-10-28) — [see the report](https://www.virustotal.com/gui/file/74b8f5ecb6487df06e086eff79804edd843b2754dac336c569cb509a562f6bfc/detection).
+Release APK verified clean on VirusTotal (checked 2026-12-05) — [see the report](https://www.virustotal.com/gui/file/097441eaf73688899254fb47a68363dab269776d9b877ab58a77cbeaa84e6ea0/detection).
 
-SHA-256 of the sold release (v1.1.3): `74b8f5ecb6487df06e086eff79804edd843b2754dac336c569cb509a562f6bfc`
+SHA-256 of the sold release (v1.2.0): `097441eaf73688899254fb47a68363dab269776d9b877ab58a77cbeaa84e6ea0`
 
 Made by **Survival-apps** · [Buy on Payhip](https://payhip.com/b/aVqMf) · [More apps](https://survival-apps.github.io/)
